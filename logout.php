@@ -1,0 +1,10 @@
+<?php
+// Démarrage de la session
+session_start();
+// Suppression de toutes les variables de session
+session_unset();
+// Destruction de la session
+session_destroy();
+// Redirection vers la page d'accueil publique
+header('Location: accueilECF.php');
+exit;
